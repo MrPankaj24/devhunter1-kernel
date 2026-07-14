@@ -67,6 +67,10 @@
 #include <linux/syscall_user_dispatch.h>
 #include <linux/task_integrity.h>
 
+#ifdef CONFIG_KSU_SUSFS
+#include <linux/susfs_def.h>
+#endif
+
 #include <linux/uaccess.h>
 #include <asm/mmu_context.h>
 #include <asm/tlb.h>
